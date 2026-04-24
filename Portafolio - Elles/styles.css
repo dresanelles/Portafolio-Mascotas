@@ -1,0 +1,271 @@
+/* Paleta de colores */
+
+/* #F7CFD8
+#F4F8D3
+#A6D6D6
+#8E7DBE */
+
+:root {
+    --color1: #F7CFD8;
+    --color2: #F4F8D3;
+    --color3: #A6D6D6;
+    --color4: #8E7DBE;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Montserrat', sans-serif; 
+    background-color: #ffffff ;
+    /* display: flex; */
+    width: 100%;
+    height: 100%;
+    font-size: 1rem;
+}
+
+
+
+
+.header {
+    background-color: var(--color3);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header p {
+    margin-top: 5px;
+}
+
+
+.navbar {
+    background-color: #212529 ;
+    padding: 10px;
+}
+
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 80px 40px;
+    gap: 40px;
+    background-color: #F4F8D3;
+}
+
+/* .main {
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    padding: 200px;
+    background-color: #F4F8D3;
+} */
+
+/* .foto-andres{
+    display: flex;
+    width: 100px;
+    height: 300px;
+    padding: 20px;
+    gap: 300px;
+} */
+.foto-andres img {
+    max-width: 100%;
+    height: 500px;
+    border-radius: 20px;
+    object-fit:cover;
+}
+
+.foto-andres:hover{
+    transform: translateY(-20px);
+}
+.parrafo-about{
+    background-color: white;
+    display: flex;
+    max-width: 400px;
+    padding: 10px;
+    border-radius: 20px;
+
+}
+
+
+.parrafo-about p {
+    width: 400px;
+    text-align: center;
+    align-items: center;
+}
+
+/* .parrafo-about:hover{
+    transform: translateY(-20px);
+} */
+
+/* Nuevas modificaciones  */
+
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+
+
+.contacto form {
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.contacto input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.contacto button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #8E7DBE;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contacto button:hover {
+    background-color: #6f5ca8;
+}
+
+
+.footer{
+    background-color: #A6D6D6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.boton-click {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    margin-bottom: 30px;
+}
+
+#mensaje {
+    padding: 20px;
+}
+
+
+/* Mascotas */
+
+
+.mascotas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.mascota img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+.mascota {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+
+.mascota:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.mascota p {
+    font-style: italic;
+}
+
+
+/* Media Queries */
+
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* ABOUT */
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* PROYECTOS */
+    .grid-proyectos {
+        grid-template-columns: 1fr;
+    }
+
+    /* MASCOTAS */
+    .mascotas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 1024px) {
+
+    .grid-proyectos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mascotas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
